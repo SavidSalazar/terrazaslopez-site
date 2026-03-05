@@ -1,0 +1,45 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  canonical?: string;
+}
+
+const { title, description = 'Terrazas López y Asociados S.C. - Firma de Contadores Públicos y Consultores en Culiacán, Sinaloa. Servicios de auditoría, contabilidad, fiscal y sistemas.', canonical } = Astro.props;
+const siteTitle = `Terrazas Lopez :: ${title}`;
+const canonicalUrl = canonical || Astro.url.href;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{siteTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl} />
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Open Graph -->
+<meta property="og:title" content={siteTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:locale" content="es_MX" />
+<meta property="og:site_name" content="Terrazas López y Asociados S.C." />
+
+<!-- JSON-LD Organization -->
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "name": "Terrazas López y Asociados S.C.",
+  "description": "Firma de Contadores Públicos y Consultores",
+  "url": "https://terrazaslopez.com.mx",
+  "telephone": "(667) 715-8940",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Culiacán",
+    "addressRegion": "Sinaloa",
+    "addressCountry": "MX"
+  }
+})} />

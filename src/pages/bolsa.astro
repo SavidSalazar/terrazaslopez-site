@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../components/BreadcrumbNav.astro';
+import BolsaForm from '../components/BolsaForm.astro';
+---
+
+<BaseLayout title="Bolsa de Trabajo" description="Bolsa de trabajo - Envía tu curriculum a Terrazas López y Asociados S.C." wide={true}>
+  <BreadcrumbNav items={[{ label: 'Bolsa de Trabajo' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Bolsa de Trabajo</h2>
+    <BolsaForm />
+  </div>
+</BaseLayout>

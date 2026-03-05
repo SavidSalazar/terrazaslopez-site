@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-gray-800 antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply text-primary-dark font-semibold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-primary text-white px-6 py-2 rounded hover:bg-primary-dark transition-colors font-medium;
+  }
+
+  .btn-secondary {
+    @apply inline-block border-2 border-primary text-primary px-6 py-2 rounded hover:bg-primary hover:text-white transition-colors font-medium;
+  }
+
+  .page-title {
+    @apply text-2xl md:text-3xl font-bold text-primary-dark mb-6 pb-3 border-b-2 border-accent;
+  }
+
+  .content-section {
+    @apply bg-white rounded-lg shadow-sm p-6 md:p-8;
+  }
+}

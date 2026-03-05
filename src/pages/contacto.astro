@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../components/BreadcrumbNav.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+
+<BaseLayout title="Contacto" description="Contáctenos - Terrazas López y Asociados S.C., Culiacán, Sinaloa.">
+  <BreadcrumbNav items={[{ label: 'Contacto' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Contacto</h2>
+    <ContactForm />
+  </div>
+</BaseLayout>

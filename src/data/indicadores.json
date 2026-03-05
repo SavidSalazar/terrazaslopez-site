@@ -1,0 +1,7 @@
+[
+  { "id": "725", "nombre": "INPC", "fecha": "2025-01-01", "valor": "137.9450", "fechaFormato": "month" },
+  { "id": "726", "nombre": "UDI", "fecha": "2025-01-15", "valor": "8.261042", "fechaFormato": "month" },
+  { "id": "727", "nombre": "Tipo de Cambio FIX", "fecha": "2025-01-20", "valor": "$17.2530", "fechaFormato": "day" },
+  { "id": "728", "nombre": "Tipo de Cambio DOF", "fecha": "2025-01-20", "valor": "$17.3845", "fechaFormato": "day" },
+  { "id": "817", "nombre": "Salarios Mínimos", "fecha": "2025-01-01", "tipo": "salarios", "zonas": { "norte": "$312.41", "resto": "$248.93", "profesional": "$374.89" }, "fechaFormato": "year" }
+]

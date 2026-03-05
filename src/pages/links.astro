@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../components/BreadcrumbNav.astro';
+import LinkCard from '../components/LinkCard.astro';
+import linksData from '../data/links.json';
+---
+
+<BaseLayout title="Links" description="Enlaces de interés: SAT, IMSS, IMCP, DOF, INEGI, Banxico y más.">
+  <BreadcrumbNav items={[{ label: 'Links' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Links de Interés</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {linksData.map((link: any) => (
+        <LinkCard
+          titulo={link.titulo}
+          url={link.url}
+          imagen={link.imagen}
+          descripcion={link.descripcion}
+        />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,42 @@
+---
+interface Props {
+  id: string;
+  nombre: string;
+  fecha: string;
+  valor: string;
+  fechaFormato: string;
+}
+
+const { id, nombre, fecha, valor, fechaFormato } = Astro.props;
+
+function formatDate(dateStr: string, formato: string): string {
+  const date = new Date(dateStr + 'T00:00:00');
+  const meses = ['ENERO', 'FEBRERO', 'MARZO', 'ABRIL', 'MAYO', 'JUNIO', 'JULIO', 'AGOSTO', 'SEPTIEMBRE', 'OCTUBRE', 'NOVIEMBRE', 'DICIEMBRE'];
+  if (formato === 'day') {
+    return `${date.getDate()} DE ${meses[date.getMonth()]} DE ${date.getFullYear()}`;
+  }
+  if (formato === 'year') {
+    return String(date.getFullYear());
+  }
+  return `${meses[date.getMonth()]} DE ${date.getFullYear()}`;
+}
+
+const fechaDisplay = formatDate(fecha, fechaFormato);
+---
+
+<div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+  <div class="bg-primary px-4 py-2">
+    <a href={`/indicadores/${id}/`} class="text-white font-semibold text-sm hover:text-accent transition-colors" title="Mostrar historial">
+      {nombre}
+    </a>
+  </div>
+  <div class="px-4 py-3 text-center">
+    <p class="text-xs text-brand-gray uppercase mb-2">{fechaDisplay}</p>
+    <p class="text-lg font-bold text-primary-dark border-t border-gray-200 pt-2">{valor}</p>
+  </div>
+  <div class="px-4 pb-3 text-center">
+    <a href={`/indicadores/${id}/`} class="text-xs text-primary hover:text-accent transition-colors font-medium">
+      Ver historial &rarr;
+    </a>
+  </div>
+</div>

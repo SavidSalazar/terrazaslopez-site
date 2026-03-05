@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+---
+
+<BaseLayout title="Visión" description="Visión de Terrazas López y Asociados S.C. - Excelencia y alta sistematización.">
+  <BreadcrumbNav items={[{ label: 'TLA', href: '/tla/' }, { label: 'Visión' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Visión</h2>
+    <blockquote class="text-gray-700 text-lg leading-relaxed italic border-l-4 border-accent pl-6 py-4">
+      Ser una firma que vaya promoviendo día a día, trabajar bajo niveles de excelencia y de alta sistematización.
+    </blockquote>
+  </div>
+</BaseLayout>

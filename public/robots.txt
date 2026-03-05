@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terrazaslopez.com.mx/sitemap-index.xml

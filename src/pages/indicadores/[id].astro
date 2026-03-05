@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import historyData from '../../data/indicadores-history.json';
+
+export function getStaticPaths() {
+  const data = historyData as Record<string, any>;
+  return Object.keys(data).map((id) => ({
+    params: { id },
+    props: { indicador: data[id] },
+  }));
+}
+
+const { id } = Astro.params;
+const { indicador } = Astro.props;
+const isSalarios = indicador.tipo === 'salarios';
+---
+
+<BaseLayout title={indicador.nombre} description={`Historial del indicador ${indicador.nombre}`} wide={true}>
+  <BreadcrumbNav items={[{ label: 'Indicadores', href: '/indicadores/' }, { label: indicador.nombre }]} />
+  <div class="content-section">
+    <h2 class="page-title">{indicador.nombre}</h2>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="bg-primary text-white">
+            {isSalarios ? (
+              <>
+                <th class="px-4 py-3 text-left font-semibold">Año</th>
+                <th class="px-4 py-3 text-left font-semibold">Zona Norte Fronteriza</th>
+                <th class="px-4 py-3 text-left font-semibold">Resto del País</th>
+                <th class="px-4 py-3 text-left font-semibold">Profesional</th>
+              </>
+            ) : (
+              <>
+                <th class="px-4 py-3 text-left font-semibold">Fecha</th>
+                <th class="px-4 py-3 text-left font-semibold">Monto</th>
+              </>
+            )}
+          </tr>
+        </thead>
+        <tbody>
+          {indicador.registros.map((reg: any, i: number) => (
+            <tr class={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
+              {isSalarios ? (
+                <>
+                  <td class="px-4 py-2.5 border-b border-gray-200 font-medium">{reg.fecha}</td>
+                  <td class="px-4 py-2.5 border-b border-gray-200">{reg.zonaNorte}</td>
+                  <td class="px-4 py-2.5 border-b border-gray-200">{reg.zonaResto}</td>
+                  <td class="px-4 py-2.5 border-b border-gray-200">{reg.zonaProfesional}</td>
+                </>
+              ) : (
+                <>
+                  <td class="px-4 py-2.5 border-b border-gray-200 font-medium">{reg.fecha}</td>
+                  <td class="px-4 py-2.5 border-b border-gray-200">{reg.valor}</td>
+                </>
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-6">
+      <a href="/indicadores/" class="btn-secondary text-sm">
+        &larr; Regresar a Indicadores
+      </a>
+    </div>
+  </div>
+</BaseLayout>

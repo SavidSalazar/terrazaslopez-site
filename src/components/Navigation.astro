@@ -1,0 +1,88 @@
+---
+const currentPath = Astro.url.pathname;
+
+const menuItems = [
+  {
+    label: 'TLA',
+    href: '/tla/',
+    children: [
+      { label: 'Sobre la Firma', href: '/tla/' },
+      { label: 'Misión', href: '/tla/mision/' },
+      { label: 'Visión', href: '/tla/vision/' },
+      { label: 'Valores', href: '/tla/valores/' },
+      { label: 'Objetivos', href: '/tla/objetivos/' },
+    ],
+  },
+  {
+    label: 'Servicios',
+    href: '/servicios/',
+    children: [
+      { label: 'Servicios', href: '/servicios/' },
+      { label: 'Auditoría', href: '/servicios/auditoria/' },
+      { label: 'Contabilidad y Fiscal', href: '/servicios/contabilidad/' },
+      { label: 'Sistemas y Organización', href: '/servicios/sistemas/' },
+    ],
+  },
+  { label: 'Indicadores', href: '/indicadores/' },
+  { label: 'Bolsa de Trabajo', href: '/bolsa/' },
+  { label: 'Contacto', href: '/contacto/' },
+  { label: 'Links', href: '/links/' },
+  { label: 'Calendario', href: '/calendario/' },
+];
+
+function isActive(href: string): boolean {
+  if (href === '/') return currentPath === '/';
+  return currentPath.startsWith(href);
+}
+---
+
+<nav class="bg-primary hidden lg:block" aria-label="Navegación principal">
+  <div class="max-w-6xl mx-auto px-4">
+    <ul class="flex items-center gap-1" role="menubar">
+      {menuItems.map((item) => (
+        <li class="relative group" role="none">
+          <a
+            href={item.href}
+            role="menuitem"
+            aria-haspopup={item.children ? 'true' : undefined}
+            aria-expanded={item.children ? 'false' : undefined}
+            class:list={[
+              'block px-4 py-3 text-sm font-medium transition-colors',
+              isActive(item.href) ? 'text-accent bg-primary-dark' : 'text-white hover:text-accent hover:bg-primary-dark',
+            ]}
+          >
+            {item.label}
+            {item.children && (
+              <svg class="inline-block w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            )}
+          </a>
+          {item.children && (
+            <ul
+              class="absolute left-0 top-full bg-primary-dark min-w-[200px] shadow-lg rounded-b-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+              role="menu"
+            >
+              {item.children.map((child) => (
+                <li role="none">
+                  <a
+                    href={child.href}
+                    role="menuitem"
+                    class:list={[
+                      'block px-4 py-2.5 text-sm transition-colors border-b border-primary/30 last:border-0',
+                      isActive(child.href) && currentPath === child.href
+                        ? 'text-accent bg-primary/50'
+                        : 'text-gray-200 hover:text-accent hover:bg-primary/50',
+                    ]}
+                  >
+                    {child.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+</nav>

@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+---
+
+<BaseLayout title="Misión" description="Misión de Terrazas López y Asociados S.C. - Servicios profesionales con lealtad, entrega y eficiencia.">
+  <BreadcrumbNav items={[{ label: 'TLA', href: '/tla/' }, { label: 'Misión' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Misión</h2>
+
+    <div class="mb-6">
+      <h3 class="text-lg font-semibold text-accent mb-2">Cliente</h3>
+      <p class="text-gray-700 leading-relaxed">
+        Somos una empresa de Contadores Públicos y Consultores dedicada a prestar servicios profesionales a las empresas de la región, teniendo siempre presente servir a nuestros clientes con lealtad, entrega y eficiencia, manteniendo un alto nivel de preparación y estando siempre al día en los cambios normativos y en los avances administrativos que interesan a la empresa.
+      </p>
+    </div>
+
+    <div>
+      <h3 class="text-lg font-semibold text-accent mb-2">Empleado</h3>
+      <p class="text-gray-700 leading-relaxed">
+        Buscar los medios necesarios para que nuestro personal sea remunerado con justicia, trabaje en un ambiente favorable y se desarrolle profesional y personalmente.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

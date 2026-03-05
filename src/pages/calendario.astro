@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../components/BreadcrumbNav.astro';
+import calendarioData from '../data/calendario.json';
+---
+
+<BaseLayout title="Calendario" description="Calendario de obligaciones fiscales: fechas importantes para personas morales y físicas.">
+  <BreadcrumbNav items={[{ label: 'Calendario' }]} />
+  <div class="content-section">
+    <h2 class="page-title">{calendarioData.titulo}</h2>
+    <div class="prose prose-sm max-w-none text-gray-700 [&_h3]:text-primary-dark [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:mt-6 [&_h3]:mb-3 [&_ul]:space-y-2 [&_li]:leading-relaxed [&_strong]:text-primary-dark" set:html={calendarioData.contenido} />
+  </div>
+</BaseLayout>

@@ -1,0 +1,130 @@
+[
+  {
+    "estado": "Aguascalientes",
+    "ciudades": ["Aguascalientes", "Calvillo", "Jesús María", "Rincón de Romos", "San Francisco de los Romo"]
+  },
+  {
+    "estado": "Baja California",
+    "ciudades": ["Mexicali", "Tijuana", "Ensenada", "Tecate", "Rosarito"]
+  },
+  {
+    "estado": "Baja California Sur",
+    "ciudades": ["La Paz", "Los Cabos", "Ciudad Constitución", "Loreto", "Comondú"]
+  },
+  {
+    "estado": "Campeche",
+    "ciudades": ["Campeche", "Ciudad del Carmen", "Champotón", "Calkiní", "Escárcega"]
+  },
+  {
+    "estado": "Chiapas",
+    "ciudades": ["Tuxtla Gutiérrez", "San Cristóbal de las Casas", "Tapachula", "Comitán", "Palenque"]
+  },
+  {
+    "estado": "Chihuahua",
+    "ciudades": ["Chihuahua", "Ciudad Juárez", "Delicias", "Cuauhtémoc", "Parral"]
+  },
+  {
+    "estado": "Ciudad de México",
+    "ciudades": ["Álvaro Obregón", "Benito Juárez", "Coyoacán", "Cuauhtémoc", "Miguel Hidalgo", "Tlalpan", "Gustavo A. Madero", "Iztapalapa", "Xochimilco"]
+  },
+  {
+    "estado": "Coahuila",
+    "ciudades": ["Saltillo", "Torreón", "Monclova", "Piedras Negras", "Acuña"]
+  },
+  {
+    "estado": "Colima",
+    "ciudades": ["Colima", "Manzanillo", "Tecomán", "Villa de Álvarez", "Armería"]
+  },
+  {
+    "estado": "Durango",
+    "ciudades": ["Durango", "Gómez Palacio", "Lerdo", "Santiago Papasquiaro", "Canatlán"]
+  },
+  {
+    "estado": "Estado de México",
+    "ciudades": ["Toluca", "Ecatepec", "Naucalpan", "Tlalnepantla", "Nezahualcóyotl", "Huixquilucan", "Metepec"]
+  },
+  {
+    "estado": "Guanajuato",
+    "ciudades": ["Guanajuato", "León", "Irapuato", "Celaya", "Salamanca", "San Miguel de Allende"]
+  },
+  {
+    "estado": "Guerrero",
+    "ciudades": ["Chilpancingo", "Acapulco", "Iguala", "Taxco", "Zihuatanejo"]
+  },
+  {
+    "estado": "Hidalgo",
+    "ciudades": ["Pachuca", "Tulancingo", "Tula de Allende", "Huejutla", "Tepeji del Río"]
+  },
+  {
+    "estado": "Jalisco",
+    "ciudades": ["Guadalajara", "Zapopan", "Tlaquepaque", "Puerto Vallarta", "Lagos de Moreno", "Tonalá"]
+  },
+  {
+    "estado": "Michoacán",
+    "ciudades": ["Morelia", "Uruapan", "Zamora", "Lázaro Cárdenas", "Pátzcuaro"]
+  },
+  {
+    "estado": "Morelos",
+    "ciudades": ["Cuernavaca", "Cuautla", "Jiutepec", "Temixco", "Yautepec"]
+  },
+  {
+    "estado": "Nayarit",
+    "ciudades": ["Tepic", "Bahía de Banderas", "Santiago Ixcuintla", "Compostela", "Tuxpan"]
+  },
+  {
+    "estado": "Nuevo León",
+    "ciudades": ["Monterrey", "San Pedro Garza García", "San Nicolás de los Garza", "Guadalupe", "Apodaca", "Santa Catarina"]
+  },
+  {
+    "estado": "Oaxaca",
+    "ciudades": ["Oaxaca de Juárez", "Salina Cruz", "Juchitán", "Tuxtepec", "Huatulco"]
+  },
+  {
+    "estado": "Puebla",
+    "ciudades": ["Puebla", "Tehuacán", "San Martín Texmelucan", "Atlixco", "Cholula"]
+  },
+  {
+    "estado": "Querétaro",
+    "ciudades": ["Querétaro", "San Juan del Río", "El Marqués", "Corregidora", "Tequisquiapan"]
+  },
+  {
+    "estado": "Quintana Roo",
+    "ciudades": ["Chetumal", "Cancún", "Playa del Carmen", "Cozumel", "Tulum"]
+  },
+  {
+    "estado": "San Luis Potosí",
+    "ciudades": ["San Luis Potosí", "Ciudad Valles", "Soledad de Graciano Sánchez", "Matehuala", "Rioverde"]
+  },
+  {
+    "estado": "Sinaloa",
+    "ciudades": ["Culiacán", "Mazatlán", "Los Mochis", "Guasave", "Navolato", "Escuinapa", "El Rosario", "Cosalá", "Angostura"]
+  },
+  {
+    "estado": "Sonora",
+    "ciudades": ["Hermosillo", "Ciudad Obregón", "Nogales", "Guaymas", "Navojoa", "San Luis Río Colorado"]
+  },
+  {
+    "estado": "Tabasco",
+    "ciudades": ["Villahermosa", "Cárdenas", "Comalcalco", "Paraíso", "Macuspana"]
+  },
+  {
+    "estado": "Tamaulipas",
+    "ciudades": ["Ciudad Victoria", "Reynosa", "Matamoros", "Tampico", "Nuevo Laredo"]
+  },
+  {
+    "estado": "Tlaxcala",
+    "ciudades": ["Tlaxcala", "Apizaco", "Huamantla", "Chiautempan", "Calpulalpan"]
+  },
+  {
+    "estado": "Veracruz",
+    "ciudades": ["Xalapa", "Veracruz", "Coatzacoalcos", "Córdoba", "Orizaba", "Poza Rica"]
+  },
+  {
+    "estado": "Yucatán",
+    "ciudades": ["Mérida", "Valladolid", "Progreso", "Tizimín", "Umán"]
+  },
+  {
+    "estado": "Zacatecas",
+    "ciudades": ["Zacatecas", "Fresnillo", "Guadalupe", "Jerez", "Río Grande"]
+  }
+]

@@ -1,0 +1,45 @@
+---
+interface Props {
+  id: string;
+  nombre: string;
+  fecha: string;
+  zonas: {
+    norte: string;
+    resto: string;
+    profesional: string;
+  };
+}
+
+const { id, nombre, fecha, zonas } = Astro.props;
+const year = new Date(fecha + 'T00:00:00').getFullYear();
+---
+
+<div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden hover:shadow-md transition-shadow col-span-full md:col-span-2 lg:col-span-3">
+  <div class="bg-primary px-4 py-2">
+    <a href={`/indicadores/${id}/`} class="text-white font-semibold text-sm hover:text-accent transition-colors" title="Mostrar historial">
+      {nombre}
+    </a>
+  </div>
+  <div class="px-4 py-3">
+    <p class="text-xs text-brand-gray uppercase text-center mb-3">{year}</p>
+    <div class="grid grid-cols-3 gap-0 border-t border-gray-200">
+      <div class="text-center p-3 border-r border-gray-200">
+        <p class="text-xs text-brand-gray mb-1">Zona Norte Fronteriza</p>
+        <p class="text-base font-bold text-primary-dark">{zonas.norte}</p>
+      </div>
+      <div class="text-center p-3 border-r border-gray-200">
+        <p class="text-xs text-brand-gray mb-1">Resto del País</p>
+        <p class="text-base font-bold text-primary-dark">{zonas.resto}</p>
+      </div>
+      <div class="text-center p-3">
+        <p class="text-xs text-brand-gray mb-1">Profesional</p>
+        <p class="text-base font-bold text-primary-dark">{zonas.profesional}</p>
+      </div>
+    </div>
+  </div>
+  <div class="px-4 pb-3 text-center">
+    <a href={`/indicadores/${id}/`} class="text-xs text-primary hover:text-accent transition-colors font-medium">
+      Ver historial &rarr;
+    </a>
+  </div>
+</div>

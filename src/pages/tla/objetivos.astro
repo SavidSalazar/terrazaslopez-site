@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+---
+
+<BaseLayout title="Objetivos" description="Objetivos de Terrazas López y Asociados S.C." wide={true}>
+  <BreadcrumbNav items={[{ label: 'TLA', href: '/tla/' }, { label: 'Objetivos' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Objetivos</h2>
+    <ul class="space-y-4">
+      {[
+        'Cubrir todas las áreas en el ejercicio profesional de la Contaduría Publica.',
+        'Mantener un buen nivel de preparación, sin descuidar la continua actualización.',
+        'Servir a nuestros clientes con efectividad, buen trato y atención oportuna.',
+        'No depender de negocios tan grandes que puedan absorber nuestro tiempo y que al retirarse o fracasar hagan peligrar nuestra estabilidad.',
+        'No condicionar los honorarios a nuestra independencia de criterio.',
+        'Innovar nuestros sistemas de trabajo.',
+        'Prestar servicio a los clientes que estemos seguros que tenemos la capacidad de conocimientos y de tiempo para atenderlo.',
+      ].map((objetivo, i) => (
+        <li class="flex items-start gap-4">
+          <span class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold">{i + 1}</span>
+          <span class="text-gray-700 pt-1">{objetivo}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

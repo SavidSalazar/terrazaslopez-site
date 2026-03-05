@@ -1,0 +1,8 @@
+[
+  { "titulo": "SAT", "url": "https://www.sat.gob.mx", "imagen": "/images/links/sat.png", "descripcion": "Servicio de Administración Tributaria" },
+  { "titulo": "IMSS", "url": "https://www.imss.gob.mx", "imagen": "/images/links/imss.png", "descripcion": "Instituto Mexicano del Seguro Social" },
+  { "titulo": "IMCP", "url": "https://imcp.org.mx", "imagen": "/images/links/imcp.png", "descripcion": "Instituto Mexicano de Contadores Públicos" },
+  { "titulo": "DOF", "url": "https://www.dof.gob.mx", "imagen": "/images/links/dof.png", "descripcion": "Diario Oficial de la Federación" },
+  { "titulo": "INEGI", "url": "https://www.inegi.org.mx", "imagen": "/images/links/inegi.png", "descripcion": "Instituto Nacional de Estadística y Geografía" },
+  { "titulo": "Banxico", "url": "https://www.banxico.org.mx", "imagen": "/images/links/banxico.png", "descripcion": "Banco de México" }
+]

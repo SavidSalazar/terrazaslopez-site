@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+---
+
+<BaseLayout title="Sistemas y Organización" description="Servicios de sistemas y organización: consultoría administrativa, análisis financiero, diseño de sistemas y reducción de costos.">
+  <BreadcrumbNav items={[{ label: 'Servicios', href: '/servicios/' }, { label: 'Sistemas y Organización' }]} />
+  <div class="content-section">
+    <h2 class="page-title">Sistemas y Organización</h2>
+    <ul class="space-y-3">
+      {[
+        'Consultoría en Administración',
+        'Análisis y Asesoría Financiera',
+        'Reexpresión de Estados Financieros',
+        'Diseño de Sistemas de Organización Administrativa',
+        'Diseño de Sistemas de Organización Contable y/o de Operación',
+        'Valuación de negocios',
+        'Auditoria para Evaluar y Corregir Sistemas y Procedimientos',
+        'Auditoria para Evaluación del Desempeño',
+        'Análisis e Implementación de Programas de Reducción de Costos',
+      ].map((item) => (
+        <li class="flex items-start gap-3">
+          <svg class="w-5 h-5 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+          <span class="text-gray-700">{item}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

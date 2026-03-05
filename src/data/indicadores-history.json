@@ -1,0 +1,52 @@
+{
+  "725": {
+    "nombre": "INPC",
+    "tipo": "standard",
+    "registros": [
+      { "fecha": "ENERO DE 2025", "valor": "137.9450" },
+      { "fecha": "DICIEMBRE DE 2024", "valor": "137.2070" },
+      { "fecha": "NOVIEMBRE DE 2024", "valor": "136.6830" },
+      { "fecha": "OCTUBRE DE 2024", "valor": "136.0040" },
+      { "fecha": "SEPTIEMBRE DE 2024", "valor": "135.8750" },
+      { "fecha": "AGOSTO DE 2024", "valor": "135.4520" }
+    ]
+  },
+  "726": {
+    "nombre": "UDI",
+    "tipo": "standard",
+    "registros": [
+      { "fecha": "ENERO DE 2025", "valor": "8.261042" },
+      { "fecha": "DICIEMBRE DE 2024", "valor": "8.231774" },
+      { "fecha": "NOVIEMBRE DE 2024", "valor": "8.209350" },
+      { "fecha": "OCTUBRE DE 2024", "valor": "8.181903" }
+    ]
+  },
+  "727": {
+    "nombre": "Tipo de Cambio FIX",
+    "tipo": "day",
+    "registros": [
+      { "fecha": "20 DE ENERO DE 2025", "valor": "$17.2530" },
+      { "fecha": "17 DE ENERO DE 2025", "valor": "$17.1980" },
+      { "fecha": "16 DE ENERO DE 2025", "valor": "$17.3200" },
+      { "fecha": "15 DE ENERO DE 2025", "valor": "$17.2850" }
+    ]
+  },
+  "728": {
+    "nombre": "Tipo de Cambio DOF",
+    "tipo": "day",
+    "registros": [
+      { "fecha": "20 DE ENERO DE 2025", "valor": "$17.3845" },
+      { "fecha": "17 DE ENERO DE 2025", "valor": "$17.3100" },
+      { "fecha": "16 DE ENERO DE 2025", "valor": "$17.4050" }
+    ]
+  },
+  "817": {
+    "nombre": "Salarios Mínimos",
+    "tipo": "salarios",
+    "registros": [
+      { "fecha": "2025", "zonaNorte": "$312.41", "zonaResto": "$248.93", "zonaProfesional": "$374.89" },
+      { "fecha": "2024", "zonaNorte": "$374.89", "zonaResto": "$248.93", "zonaProfesional": "$312.41" },
+      { "fecha": "2023", "zonaNorte": "$312.41", "zonaResto": "$207.44", "zonaProfesional": "$312.41" }
+    ]
+  }
+}
